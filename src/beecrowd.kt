@@ -41,10 +41,22 @@ fun main() {
     val A:Double = 5.0*2
     val B:Double = 6.0*3
     val C:Double = 7.0*5
+    val MEDIA:Double = A+B+C/10.0 
+    println("MEDIA=${"%.4f".format(MEDIA)}")
 
+////////////////////////////////////   1008
+    val Number = readLine()!!.toInt()
+    val salary = readLine()!!.toInt()
+    val workingHours = readLine()!!.toDouble()
+    val amount = salary *workingHours
+    println ("Number = $Number")
+    println ("Salary = U$ %.2f".format(amount))
+//////////////////////
 
-    val MEDIA:Double =  A+B+C/10.0
-    println(MEDIA)
-   // println("MEDIA=${"%.4f".format(MEDIA)}")
-
+    val sellersName = readLine()!!.toString()
+    val fixedSalary = readLine()!!.toDouble()
+    val totalSales = readLine()!!.toDouble()
+    val comission =totalSales * 0.15
+    val finalsalary = fixedSalary + comission
+    println("Total = R$ %.2f".format(finalsalary))
 }
